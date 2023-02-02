@@ -1,4 +1,4 @@
-> คำสั่งช้วยเหลือ `<command> --help` สำหรับคำสั่งทั้งหมด 
+> คำสั่งช่วยเหลือ `<command> --help` สำหรับคำสั่งทั้งหมด 
 # Docker CLI
 ## Container
 #### List containers
