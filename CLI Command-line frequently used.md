@@ -1,4 +1,4 @@
-> คำสั่งช่วยเหลือ `<command> --help` สำหรับคำสั่งทั้งหมด หรือ [Docker Docs](https://docs.docker.com/engine/reference/run/) เพื่อดูเพิ่มเติม 
+> ดูวิธีใช้คำสั่งด้วย `<command> --help` หรือ [Docker Docs](https://docs.docker.com/engine/reference/run/) เพื่อดูแบบละเอียด
 # Docker CLI
 ## Container
 - `docker ps -a` แสดงรายการ container ทั้งหมด
