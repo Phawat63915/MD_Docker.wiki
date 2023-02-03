@@ -2,18 +2,18 @@
 # Docker CLI
 ## Container
 - `docker ps -a` แสดงรายการ container ทั้งหมด
-- `docker run <container_name>` สำหรับสร้าง container ใหม่และรันคำสั่งใน container นั้น
-- `docker start <container_name>` เริ่ม container ที่หยุดทำงานแล้ว
-- `docker stop <container_name>` หยุด container ที่กำลังทำงานอยู่
+- `docker run "container_name"` สำหรับสร้าง container ใหม่และรันคำสั่งใน container นั้น
+- `docker start "container_name"` เริ่ม container ที่หยุดทำงานแล้ว
+- `docker stop "container_name"` หยุด container ที่กำลังทำงานอยู่
 - `docker stats` แสดงสถิติการใช้งานของ container
 - `docker top` แสดง process ที่กำลังทำงานใน container
 - `docker rm` ลบ container
 - `docker rename` เปลี่ยนชื่อ container
 - `docker pause` หยุดการทำงานของ container
 - `docker unpause` เริ่มการทำงานของ container
-- `docker kill <container_name>` สั่งให้ container หยุดทำงาน
-- `docker inspect <container_name>` สำหรับแสดงรายละเอียดของ container
-- `docker exec -it <container_name> bin/bash` เข้า shell ใน container
+- `docker kill "container_name"` สั่งให้ container หยุดทำงาน
+- `docker inspect "container_name"` สำหรับแสดงรายละเอียดของ container
+- `docker exec -it "container_name" bin/bash` เข้า shell ใน container
 - `docker attach` สำหรับเชื่อมต่อ input, output, error stream ของ container ที่กำลังทำงานอยู่
 
 ## Image
