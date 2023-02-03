@@ -1,18 +1,19 @@
 > คำสั่งช่วยเหลือ `<command> --help` สำหรับคำสั่งทั้งหมด 
 # Docker CLI
 ## Container
-- `docker ps -a` แสดงรายการ container ทั้งหมด
-- `docker start "CONTAINER"` เริ่ม container ที่หยุดทำงานแล้ว
-- `docker stop "CONTAINER"` หยุด container ที่กำลังทำงานอยู่
-- `docker rm "CONTAINER"` ลบ container
-- `docker exec -it "CONTAINER" bin/bash` เข้า shell ใน container
-- `docker inspect "CONTAINER"` สำหรับแสดงรายละเอียดของ container
-- `docker rename "CONTAINER" "NEW_NAME"` เปลี่ยนชื่อ container
-- `docker kill "CONTAINER"` สั่งให้ container หยุดทำงาน
-- `docker stats` แสดง task container
-- `docker top` แสดง process ที่กำลังทำงานใน container
-- `docker pause "CONTAINER"` หยุดการทำงานของ container
-- `docker unpause "CONTAINER"` เริ่มการทำงานของ container
+- docker
+    - `ps -a` แสดงรายการ container ทั้งหมด
+    - `start "CONTAINER"` เริ่ม container ที่หยุดทำงานแล้ว
+    - `stop "CONTAINER"` หยุด container ที่กำลังทำงานอยู่
+    - `rm "CONTAINER"` ลบ container
+    - `exec -it "CONTAINER" bin/bash` เข้า shell ใน container
+    - `inspect "CONTAINER"` สำหรับแสดงรายละเอียดของ container
+    - `rename "CONTAINER" "NEW_NAME"` เปลี่ยนชื่อ container
+    - `kill "CONTAINER"` สั่งให้ container หยุดทำงาน
+    - `stats` แสดง task container
+    - `top` แสดง process ที่กำลังทำงานใน container
+    - `pause "CONTAINER"` หยุดการทำงานของ container
+    - `unpause "CONTAINER"` เริ่มการทำงานของ container
 
 ## Image
 - `docker image ls -a` ดูรายการ image ทั้งหมดที่มีอยู่ในเครื่อง
