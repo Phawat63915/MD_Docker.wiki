@@ -7,9 +7,7 @@
 - `docker network rm $(docker network ls -q)` ลบ network ทั้งหมดที่ไม่ได้ใช้งานอยู่
 - `docker volume rm $(docker volume ls -q)` ลบ volume ทั้งหมดที่ไม่ได้ใช้งานอยู่
 - `docker system prune` ลบ container, image, network, volume ทั้งหมดที่ไม่ได้ใช้งานอยู่
-- `docker system prune -a` ลบ container, image, network, volume ทั้งหมดที่ไม่ได้ใช้งานอยู่ และรวมถึง image ที่ไม่ได้ใช้งานอยู่
-- `docker system prune -f` ลบ container, image, network, volume ทั้งหมดที่ไม่ได้ใช้งานอยู่ และรวมถึง image ที่ไม่ได้ใช้งานอยู่ โดยไม่ต้องยืนยัน
-- `docker system prune -f --volumes` ลบ container, image, network, volume ทั้งหมดที่ไม่ได้ใช้งานอยู่ และรวมถึง image ที่ไม่ได้ใช้งานอยู่ โดยไม่ต้องยืนยัน และลบ volume ทั้งหมดที่ไม่ได้ใช้งานอยู่
+- `docker system prune -a -f` ลบ container, image, network, volume ทั้งหมดที่ไม่ได้ใช้งานอยู่ และรวมถึง image ที่ไม่ได้ใช้งานอยู่
 - `docker system df` แสดงข้อมูลของ image, container, volume ที่ไม่ได้ใช้งานอยู่
 - `docker system df -v` แสดงข้อมูลของ image, container, volume ที่ไม่ได้ใช้งานอยู่ รวมถึงข้อมูลของ volume ที่ไม่ได้ใช้งานอยู่
 - `docker system df -v --format "table {{.Type}}\t{{.Size}}\t{{.Reclaimable}}\t{{.Count}}"` แสดงข้อมูลของ image, container, volume ที่ไม่ได้ใช้งานอยู่ รวมถึงข้อมูลของ volume ที่ไม่ได้ใช้งานอยู่ และแสดงในรูปแบบตาราง
