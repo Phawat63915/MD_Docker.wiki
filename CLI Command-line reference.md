@@ -7,7 +7,6 @@
 - `docker rm "CONTAINER"` ลบ container
 - `docker exec -it "CONTAINER" bin/bash` เข้า shell ใน container
 - `docker inspect "CONTAINER"` สำหรับแสดงรายละเอียดของ container
-- `docker run "CONTAINER"` สำหรับสร้าง container ใหม่และรันคำสั่งใน container นั้น
 - `docker rename "CONTAINER" "NEW_NAME"` เปลี่ยนชื่อ container
 - `docker kill "CONTAINER"` สั่งให้ container หยุดทำงาน
 - `docker stats` แสดง task container
@@ -23,30 +22,21 @@
 
 ## Network
 - `docker network ls` ดูรายการ network ทั้งหมดที่มีอยู่ในเครื่อง
-- `docker network create` สร้าง network ใหม่
-- `docker network rm` ลบ network ที่ไม่ได้ใช้งานออกจากเครื่อง
-- `docker network connect` เชื่อม container ไปยัง network
-- `docker network disconnect` ยกเลิกการเชื่อม container ไปยัง network
+- `docker network create "NAME&ID"` สร้าง network ใหม่
+- `docker network rm "NAME&ID"` ลบ network ที่ไม่ได้ใช้งานออกจากเครื่อง
+- `docker network connect "NETWORK_NAME&ID" "CONTAINER"` เชื่อม container ไปยัง network
+- `docker network disconnect "NETWORK_NAME&ID" "CONTAINER"` ยกเลิกการเชื่อม container ไปยัง network
 
 ## Volume
 - `docker volume ls` ดูรายการ volume ทั้งหมดที่มีอยู่ในเครื่อง
-- `docker volume create` สร้าง volume ใหม่
-- `docker volume rm` ลบ volume ที่ไม่ได้ใช้งานออกจากเครื่อง
+- `docker volume create "VOLUME_NAME"` สร้าง volume ใหม่
+- `docker volume rm "VOLUME_NAME"` ลบ volume ที่ไม่ได้ใช้งานออกจากเครื่อง
 
 # Docker Compose CLI
+> เวลาใช้ docker-compose ให้เข้าไปที่ directory ที่มี docker-compose.yml อยู่ก่อน
 - `docker-compose config` ตรวจสอบ syntax ของ compose file
 - `docker-compose build` สร้าง image จาก compose file
 - `docker-compose up` รัน container จาก compose file
 - `docker-compose stop` หยุด container ที่รันจาก compose file
 - `docker-compose rm` ลบ container ที่รันจาก compose file
 - `docker-compose down` ลบ image ที่สร้างจาก compose file
-
-# Daemon CLI
-- `dockerd` เริ่ม daemon
-- `dockerd --stop` หยุด daemon
-- `dockerd --restart` รีสตาร์ท daemon
-- `dockerd --reload` โหลด daemon ใหม่
-- `dockerd --log-level` ดู log ของ daemon
-- `dockerd --config-file`เริ่ม daemon ด้วย config ที่กำหนดเอง
-- `dockerd --registry-mirror` เริ่ม daemon ด้วย registry mirror ที่กำหนดเอง
-
