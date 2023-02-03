@@ -1,22 +1,22 @@
 > คำสั่งช่วยเหลือ `<command> --help` สำหรับคำสั่งทั้งหมด 
 # Docker CLI
 ## Container
-- `docker ps` แสดงรายการ container เพิ่ม `-a` แสดงรายการทั้งหมดที่มีอยู่ในเครื่อง [more](google.com)
-- `docker run` สำหรับสร้าง container ใหม่และรันคำสั่งใน container นั้น [more](google.com)
-- `docker start` สำหรับเริ่ม container ที่หยุดทำงานแล้ว [more](google.com)
-- `docker stop` สำหรับหยุด container ที่กำลังทำงานอยู่ [more](google.com)
-- `docker stats` สำหรับแสดงสถิติการใช้งานของ container [more](google.com)
-- `docker top` สำหรับแสดง process ที่กำลังทำงานใน container [more](google.com)
-- `docker rm` สำหรับลบ container [more](google.com)
-- `docker rename` สำหรับเปลี่ยนชื่อ container [more](google.com)
-- `docker pause` สำหรับหยุดการทำงานของ container [more](google.com)
-- `docker unpause` สำหรับเริ่มการทำงานของ container [more](google.com)
-- `docker kill` สำหรับสั่งให้ container หยุดทำงาน [more](google.com)
-- `docker inspect` สำหรับแสดงรายละเอียดของ container [more](google.com)
-- `docker ls -l` สำหรับแสดงรายการ container ที่สร้างล่าสุด [more](google.com)
-- `docker ls -a` สำหรับแสดงรายการ container ทั้งหมด [more](google.com)
-- `docker exec` สำหรับรันคำสั่งใน container ที่กำลังทำงานอยู่ [more](google.com)
-- `docker attach` สำหรับเชื่อมต่อ input, output, error stream ของ container ที่กำลังทำงานอยู่ [more](google.com)
+- `docker ps` แสดงรายการ container เพิ่ม `-a` แสดงรายการทั้งหมดที่มีอยู่ในเครื่อง
+- `docker run` สำหรับสร้าง container ใหม่และรันคำสั่งใน container นั้น
+- `docker start` สำหรับเริ่ม container ที่หยุดทำงานแล้ว
+- `docker stop` สำหรับหยุด container ที่กำลังทำงานอยู่
+- `docker stats` สำหรับแสดงสถิติการใช้งานของ container
+- `docker top` สำหรับแสดง process ที่กำลังทำงานใน container
+- `docker rm` สำหรับลบ container
+- `docker rename` สำหรับเปลี่ยนชื่อ container
+- `docker pause` สำหรับหยุดการทำงานของ container
+- `docker unpause` สำหรับเริ่มการทำงานของ container
+- `docker kill` สำหรับสั่งให้ container หยุดทำงาน
+- `docker inspect` สำหรับแสดงรายละเอียดของ container
+- `docker ls -l` สำหรับแสดงรายการ container ที่สร้างล่าสุด
+- `docker ls -a` สำหรับแสดงรายการ container ทั้งหมด
+- `docker exec` สำหรับรันคำสั่งใน container ที่กำลังทำงานอยู่
+- `docker attach` สำหรับเชื่อมต่อ input, output, error stream ของ container ที่กำลังทำงานอยู่
 
 ## Image
 - `docker image ls` สำหรับดูรายการ image ทั้งหมดที่มีอยู่ในเครื่อง
