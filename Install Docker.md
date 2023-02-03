@@ -2,7 +2,7 @@
 ```bash
 sudo bash < <(curl -s https://get.docker.com/)
 ```
-<details><summary>Install Step by Step</summary>
+<details><summary>Manual</summary>
 
 1. Update and Upgrade
 ```bash
