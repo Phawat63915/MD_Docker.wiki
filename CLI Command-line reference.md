@@ -6,7 +6,7 @@
 - `docker container start` สำหรับเริ่ม container ที่หยุดทำงานแล้ว
 - `docker container stop` สำหรับหยุด container ที่กำลังทำงานอยู่
 - `docker container stats` สำหรับแสดงสถิติการใช้งานของ container
-- - `docker container top` สำหรับแสดง process ที่กำลังทำงานใน container
+- `docker container top` สำหรับแสดง process ที่กำลังทำงานใน container
 - `docker container rm` สำหรับลบ container
 - `docker container rename` สำหรับเปลี่ยนชื่อ container
 - `docker container pause` สำหรับหยุดการทำงานของ container
@@ -42,68 +42,39 @@
 - `docker container run --volume` สำหรับรันคำสั่งใน container ใหม่และ mount volume ของ container นั้น
 
 ## Image
-#### List images
-`docker image ls` สำหรับดูรายการ image ทั้งหมดที่มีอยู่ในเครื่อง
-#### Pull image
-`docker image pull` สำหรับดาวน์โหลด image จาก Docker Hub
-#### Remove image
-`docker image rm` สำหรับลบ image ที่ไม่ได้ใช้งานออกจากเครื่อง
-#### Tag image
-`docker image tag` สำหรับ tag image ใหม่
-#### Build image
-`docker image build` สำหรับสร้าง image ใหม่จาก Dockerfile
-#### Push image
-`docker image push` สำหรับอัพโหลด image ไปยัง Docker Hub
+- `docker image ls` สำหรับดูรายการ image ทั้งหมดที่มีอยู่ในเครื่อง
+- `docker image pull` สำหรับดาวน์โหลด image จาก Docker Hub
+- `docker image rm` สำหรับลบ image ที่ไม่ได้ใช้งานออกจากเครื่อง
+- `docker image tag` สำหรับ tag image ใหม่
+- `docker image build` สำหรับสร้าง image ใหม่จาก Dockerfile
+- `docker image push` สำหรับอัพโหลด image ไปยัง Docker Hub
 
 ## Network
-#### List networks
-`docker network ls` สำหรับดูรายการ network ทั้งหมดที่มีอยู่ในเครื่อง
-#### Create network
-`docker network create` สำหรับสร้าง network ใหม่
-#### Remove network
-`docker network rm` สำหรับลบ network ที่ไม่ได้ใช้งานออกจากเครื่อง
-#### Connect container to network
-`docker network connect` สำหรับเชื่อม container ไปยัง network
-#### Disconnect container from network
-`docker network disconnect` สำหรับยกเลิกการเชื่อม container ไปยัง network
+- `docker network ls` สำหรับดูรายการ network ทั้งหมดที่มีอยู่ในเครื่อง
+- `docker network create` สำหรับสร้าง network ใหม่
+- `docker network rm` สำหรับลบ network ที่ไม่ได้ใช้งานออกจากเครื่อง
+- `docker network connect` สำหรับเชื่อม container ไปยัง network
+- `docker network disconnect` สำหรับยกเลิกการเชื่อม container ไปยัง network
 
 ## Volume
-#### List volumes
-`docker volume ls` สำหรับดูรายการ volume ทั้งหมดที่มีอยู่ในเครื่อง
-#### Create volume
-`docker volume create` สำหรับสร้าง volume ใหม่
-#### Remove volume
-`docker volume rm` สำหรับลบ volume ที่ไม่ได้ใช้งานออกจากเครื่อง
+- `docker volume ls` สำหรับดูรายการ volume ทั้งหมดที่มีอยู่ในเครื่อง
+- `docker volume create` สำหรับสร้าง volume ใหม่
+- `docker volume rm` สำหรับลบ volume ที่ไม่ได้ใช้งานออกจากเครื่อง
 
 # Docker Compose CLI
-## Compose file
-#### Validate compose file
-`docker-compose config` สำหรับตรวจสอบ syntax ของ compose file
-#### Build images
-`docker-compose build` สำหรับสร้าง image จาก compose file
-#### Run containers
-`docker-compose up` สำหรับรัน container จาก compose file
-#### Stop containers
-`docker-compose stop` สำหรับหยุด container ที่รันจาก compose file
-#### Remove containers
-`docker-compose rm` สำหรับลบ container ที่รันจาก compose file
-#### Remove images
-`docker-compose down` สำหรับลบ image ที่สร้างจาก compose file
+- `docker-compose config` สำหรับตรวจสอบ syntax ของ compose file
+- `docker-compose build` สำหรับสร้าง image จาก compose file
+- `docker-compose up` สำหรับรัน container จาก compose file
+- `docker-compose stop` สำหรับหยุด container ที่รันจาก compose file
+- `docker-compose rm` สำหรับลบ container ที่รันจาก compose file
+- `docker-compose down` สำหรับลบ image ที่สร้างจาก compose file
 
 # Daemon CLI
-## Daemon
-#### Start daemon
-`dockerd` สำหรับเริ่ม daemon
-#### Stop daemon
-`dockerd --stop` สำหรับหยุด daemon
-#### Restart daemon
-`dockerd --restart` สำหรับรีสตาร์ท daemon
-#### Reload daemon
-`dockerd --reload` สำหรับโหลด daemon ใหม่
-#### Show daemon logs
-`dockerd --log-level` สำหรับดู log ของ daemon
-#### Start daemon with custom config
-`dockerd --config-file` สำหรับเริ่ม daemon ด้วย config ที่กำหนดเอง
-#### Start daemon with custom registry mirror
-`dockerd --registry-mirror` สำหรับเริ่ม daemon ด้วย registry mirror ที่กำหนดเอง
+- `dockerd` สำหรับเริ่ม daemon
+- `dockerd --stop` สำหรับหยุด daemon
+- `dockerd --restart` สำหรับรีสตาร์ท daemon
+- `dockerd --reload` สำหรับโหลด daemon ใหม่
+- `dockerd --log-level` สำหรับดู log ของ daemon
+- `dockerd --config-file` สำหรับเริ่ม daemon ด้วย config ที่กำหนดเอง
+- `dockerd --registry-mirror` สำหรับเริ่ม daemon ด้วย registry mirror ที่กำหนดเอง
 
