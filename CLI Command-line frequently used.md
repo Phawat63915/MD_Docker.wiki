@@ -1,8 +1,8 @@
 > ดูวิธีใช้คำสั่งด้วย `<command> --help` หรือ [Docker Docs](https://docs.docker.com/engine/reference/run/) เพื่อดูแบบละเอียด
 # Docker CLI
-Delete all containers, images, networks, and volumes | `docker system prune -a -f` (include unused images)
+Delete all containers, images | `docker system prune -a -f` networks, and volumes (include unused images)
 ```bash
-docker stop $(docker ps -a -q) && docker rm $(docker ps -a -q) && docker rmi $(docker images -q) && docker network rm $(docker network ls -q) && docker volume rm $(docker volume ls -q)
+docker stop $(docker ps -a -q) && docker rm $(docker ps -a -q) && docker rmi $(docker images -q)
 ```
 
 ## Container
