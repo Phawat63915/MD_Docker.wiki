@@ -1,7 +1,7 @@
 > คำสั่งช่วยเหลือ `<command> --help` สำหรับคำสั่งทั้งหมด 
 # Docker CLI
 ## Container
-- docker
+- `docker`
     - `ps -a` แสดงรายการ container ทั้งหมด
     - `start "CONTAINER"` เริ่ม container ที่หยุดทำงานแล้ว
     - `stop "CONTAINER"` หยุด container ที่กำลังทำงานอยู่
