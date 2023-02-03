@@ -12,18 +12,6 @@ docker start $(docker ps -aq)
 ```bash
 docker stop $(docker ps -aq)
 ```
-**compose up and build | add** `-d` **for run in background**
-```bash
-docker compose up --build --no-cache
-```
-**compose down delete all container from compose file directory**
-```bash
-docker compose down --rmi all -v --remove-orphans
-```
-**compose down stop all container from compose
-```bash
-docker compose stop
-``` 
 
 ## Container
 - `docker ps -a` แสดงรายการ container ทั้งหมด
@@ -58,7 +46,18 @@ docker compose stop
 - `docker volume rm "VOLUME_NAME"` ลบ volume ที่ไม่ได้ใช้งานออกจากเครื่อง
 
 # Docker Compose CLI
+
 > เวลาใช้ docker-compose ให้เข้าไปที่ directory ที่มี docker-compose.yml อยู่ก่อน
+
+**Up and build | add** `-d` **for run in background**
+```bash
+docker compose up --build --no-cache
+```
+**Down delete all container from compose file directory**
+```bash
+docker compose down --rmi all -v --remove-orphans
+```
+
 - `docker compose config` ตรวจสอบ syntax ของ compose file
 - `docker compose build` สร้าง image จาก compose file
 - `docker compose up` รัน container จาก compose file
