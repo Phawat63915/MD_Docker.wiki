@@ -1,7 +1,5 @@
-> คำสั่งช่วยเหลือ `<command> --help` สำหรับคำสั่งทั้งหมด 
+> คำสั่งช่วยเหลือ `<command> --help` สำหรับคำสั่งทั้งหมด หรือ [Docker Docs](https://docs.docker.com/engine/reference/run/) เพื่อดูเพิ่มเติม 
 # Docker CLI
-> หากต้องการดูคำสั่งทั้งหมด [Docker Docs](https://docs.docker.com/engine/reference/run/) เลยงับ
-
 ## Container
 - `docker ps -a` แสดงรายการ container ทั้งหมด
 - `docker start "CONTAINER"` เริ่ม container ที่หยุดทำงานแล้ว
