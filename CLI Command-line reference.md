@@ -1,39 +1,38 @@
 > คำสั่งช่วยเหลือ `<command> --help` สำหรับคำสั่งทั้งหมด 
 # Docker CLI
 ## Container
-#### List containers
 `docker container ls` หรือ `docker ps` สำหรับแสดงรายการ container ที่กำลังทำงานอยู่
-#### Run a command in a new container
+
 `docker container run` สำหรับสร้าง container ใหม่และรันคำสั่งใน container นั้น
-#### Start one or more stopped containers
+
 `docker container start` สำหรับเริ่ม container ที่หยุดทำงานแล้ว
-#### Stop one or more running containers
+
 `docker container stop` สำหรับหยุด container ที่กำลังทำงานอยู่
-#### Display a live stream of container(s) resource usage statistics
+
 `docker container stats` สำหรับแสดงสถิติการใช้งานของ container
-#### Show the running processes of a container
+
 `docker container top` สำหรับแสดง process ที่กำลังทำงานใน container
-#### Remove one or more containers
+
 `docker container rm` สำหรับลบ container
-#### Rename a container
+
 `docker container rename` สำหรับเปลี่ยนชื่อ container
-#### Pause all processes within one or more containers
+
 `docker container pause` สำหรับหยุดการทำงานของ container
-#### Unpause all processes within one or more containers
+
 `docker container unpause` สำหรับเริ่มการทำงานของ container
-#### Kill one or more running containers
+
 `docker container kill` สำหรับสั่งให้ container หยุดทำงาน
-#### Display detailed information on one or more containers
+
 `docker container inspect` สำหรับแสดงรายละเอียดของ container
-#### Display the latest created container, including non-running ones
+
 `docker container ls -l` สำหรับแสดงรายการ container ที่สร้างล่าสุด
-#### List containers
+
 `docker container ls -a` สำหรับแสดงรายการ container ทั้งหมด
-#### Run a command in a running container
+
 `docker container exec` สำหรับรันคำสั่งใน container ที่กำลังทำงานอยู่
-#### Attach local standard input, output, and error streams to a running container
+
 `docker container attach` สำหรับเชื่อมต่อ input, output, error stream ของ container ที่กำลังทำงานอยู่
-#### Run a command in a new container
+
 `docker container run -it` สำหรับรันคำสั่งใน container ใหม่
 
 `docker container run -d` สำหรับรันคำสั่งใน container ใหม่และทำให้ container ทำงานอยู่เบื้องหลัง
