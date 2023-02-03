@@ -12,14 +12,18 @@ docker start $(docker ps -aq)
 ```bash
 docker stop $(docker ps -aq)
 ```
-**compose up add** `-d` **for run in background**
+**compose up and build | add** `-d` **for run in background**
 ```bash
-docker-compose up --build --no-cache
+docker compose up --build --no-cache
 ```
 **compose down delete all container from compose file directory**
 ```bash
 docker compose down --rmi all -v --remove-orphans
 ```
+**compose down stop all container from compose
+```bash
+docker compose stop
+``` 
 
 ## Container
 - `docker ps -a` แสดงรายการ container ทั้งหมด
