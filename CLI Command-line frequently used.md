@@ -2,7 +2,7 @@
 # Docker CLI
 Delete all containers, images | `docker system prune -a -f` networks, and volumes (include unused images)
 ```bash
-docker stop $(docker ps -a -q) && docker rm $(docker ps -a -q) && docker rmi $(docker images -q)
+docker stop $(docker ps -aq) && docker rm $(docker ps -aq) && docker rmi $(docker images -aq)
 ```
 
 ## Container
@@ -39,9 +39,9 @@ docker stop $(docker ps -a -q) && docker rm $(docker ps -a -q) && docker rmi $(d
 
 # Docker Compose CLI
 > เวลาใช้ docker-compose ให้เข้าไปที่ directory ที่มี docker-compose.yml อยู่ก่อน
-- `docker-compose config` ตรวจสอบ syntax ของ compose file
-- `docker-compose build` สร้าง image จาก compose file
-- `docker-compose up` รัน container จาก compose file
-- `docker-compose stop` หยุด container ที่รันจาก compose file
-- `docker-compose rm` ลบ container ที่รันจาก compose file
-- `docker-compose down` ลบ image ที่สร้างจาก compose file
+- `docker compose config` ตรวจสอบ syntax ของ compose file
+- `docker compose build` สร้าง image จาก compose file
+- `docker compose up` รัน container จาก compose file
+- `docker compose stop` หยุด container ที่รันจาก compose file
+- `docker compose rm` ลบ container ที่รันจาก compose file
+- `docker compose down` ลบ image ที่สร้างจาก compose file
