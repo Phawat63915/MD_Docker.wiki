@@ -1,4 +1,4 @@
-> ดูวิธีใช้คำสั่งด้วย `<command> --help` หรือ [Docker Docs](https://docs.docker.com/engine/reference/run/) เพื่อดูแบบละเอียด
+> **Tip:** ดูวิธีใช้คำสั่งด้วย `<command> --help` หรือ [Docker Docs](https://docs.docker.com/engine/reference/run/) เพื่อดูแบบละเอียด
 # Docker CLI
 **Delete all containers, images |** `docker system prune -a -f` **networks, and volumes (include unused images)**
 ```bash
@@ -47,7 +47,7 @@ docker stop $(docker ps -aq)
 
 # Docker Compose CLI
 
-> เวลาใช้ docker-compose ให้เข้าไปที่ directory ที่มี docker-compose.yml อยู่ก่อน
+> **Note:** เวลาใช้ docker-compose ให้เข้าไปที่ directory ที่มี docker-compose.yml อยู่ก่อน
 
 **Up and build | add** `-d` **for run in background**
 ```bash
