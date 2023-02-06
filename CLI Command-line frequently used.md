@@ -18,7 +18,7 @@ docker exec -it "CONTAINER" bash
 ```
 <details><summary>To Do Example for Container Shell</summary>
 
-Install vim and nano
+Install Vim and Nano for Edit File
 ```bash
 sudo apt-get update -y && sudo apt-get install vim nano -y
 ```
@@ -26,11 +26,11 @@ Install git for Clone Project Github
 ```bash
 sudo apt-get update -y && sudo apt-get install git -y
 ```
-Install curl and wget
+Install curl and wget for Download File
 ```bash
 sudo apt-get update -y && sudo apt-get install curl wget -y
 ```
-Install zip
+Install zip and unzip for Compress and Decompress File
 ```bash
 sudo apt-get update -y && sudo apt-get install zip unzip -y
 ```
