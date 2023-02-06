@@ -13,26 +13,27 @@ docker start $(docker ps -aq)
 docker stop $(docker ps -aq)
 ```
 **Connect to container Shell**
+> **Note:** ตัวอย่างการเชื่อมต่อ Shell ของ Container ที่ชื่อว่า `my_container` โดยใช้คำสั่ง `docker exec -it my_container bash`
 ```bash
 docker exec -it "CONTAINER" bash
 ```
 <details><summary>To Do Example for Container Shell</summary>
-
+> **Note:** เลือกตัวอย่างที่ต้องการใช้งาน หรือ Pakcage ที่ต้องการติดตั้ง
 Install Vim and Nano for Edit File
 ```bash
-sudo apt-get update -y && sudo apt-get install vim nano -y
+apt-get update -y && apt-get install vim nano -y
 ```
 Install git for Clone Project Github
 ```bash
-sudo apt-get update -y && sudo apt-get install git -y
+apt-get update -y && apt-get install git -y
 ```
 Install curl and wget for Download File
 ```bash
-sudo apt-get update -y && sudo apt-get install curl wget -y
+apt-get update -y && apt-get install curl wget -y
 ```
 Install zip and unzip for Compress and Decompress File
 ```bash
-sudo apt-get update -y && sudo apt-get install zip unzip -y
+apt-get update -y && apt-get install zip unzip -y
 ```
 
 <!-- 
