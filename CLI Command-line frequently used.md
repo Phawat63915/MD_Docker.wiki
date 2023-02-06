@@ -16,11 +16,176 @@ docker stop $(docker ps -aq)
 ```bash
 docker exec -it "CONTAINER" bash
 ```
-<details><summary>Command in Shell Example</summary>
+<details><summary>To Do Example for Container Shell</summary>
 
 Install vim and nano
 ```bash
 sudo apt-get update -y && sudo apt-get install vim nano -y
+```
+Install git
+```bash
+sudo apt-get install git -y
+```
+Install curl and wget
+```bash
+sudo apt-get update -y && sudo apt-get install curl wget -y
+```
+Install zip
+```bash
+sudo apt-get update -y && sudo apt-get install zip unzip -y
+```
+
+Install python3
+```bash
+sudo apt-get install python3 -y
+```
+Install python3-pip
+```bash
+sudo apt-get install python3-pip -y
+```
+Install python3-venv
+```bash
+sudo apt-get install python3-venv -y
+```
+Install python3-dev
+```bash
+sudo apt-get install python3-dev -y
+```
+Install python3-setuptools
+```bash
+sudo apt-get install python3-setuptools -y
+```
+Install python3-wheel
+```bash
+sudo apt-get install python3-wheel -y
+```
+Install python3-tk
+```bash
+sudo apt-get install python3-tk -y
+```
+Install python3-numpy
+```bash
+sudo apt-get install python3-numpy -y
+```
+Install python3-scipy
+```bash
+sudo apt-get install python3-scipy -y
+```
+Install python3-matplotlib
+```bash
+sudo apt-get install python3-matplotlib -y
+```
+Install python3-pandas
+```bash
+sudo apt-get install python3-pandas -y
+```
+Install python3-sklearn
+```bash
+sudo apt-get install python3-sklearn -y
+```
+Install python3-skimage
+```bash
+sudo apt-get install python3-skimage -y
+```
+Install python3-sympy
+```bash
+sudo apt-get install python3-sympy -y
+```
+Install python3-nose
+```bash
+sudo apt-get install python3-nose -y
+```
+Install python3-pytest
+```bash
+sudo apt-get install python3-pytest -y
+```
+Install python3-pytest-cov
+```bash
+sudo apt-get install python3-pytest-cov -y
+```
+Install python3-pytest-xdist
+```bash
+sudo apt-get install python3-pytest-xdist -y
+```
+Install python3-pytest-mock
+```bash
+sudo apt-get install python3-pytest-mock -y
+```
+Install python3-pytest-forked
+```bash
+sudo apt-get install python3-pytest-forked -y
+```
+Install python3-pytest-catchlog
+```bash
+sudo apt-get install python3-pytest-catchlog -y
+```
+Install python3-pytest-benchmark
+```bash
+sudo apt-get install python3-pytest-benchmark -y
+```
+Install python3-pytest-asyncio
+```bash
+sudo apt-get install python3-pytest-asyncio -y
+```
+Install python3-pytest-qt
+```bash
+sudo apt-get install python3-pytest-qt -y
+```
+Install python3-pytest-timeout
+```bash
+sudo apt-get install python3-pytest-timeout -y
+```
+Install python3-pytest-sugar
+```bash
+sudo apt-get install python3-pytest-sugar -y
+```
+Install python3-pytest-instafail
+```bash
+sudo apt-get install python3-pytest-instafail -y
+```
+Install python3-pytest-randomly
+```bash
+sudo apt-get install python3-pytest-randomly -y
+```
+Install python3-pytest-remotedata
+```bash
+sudo apt-get install python3-pytest-remotedata -y
+```
+Install python3-pytest-doctestplus
+```bash
+sudo apt-get install python3-pytest-doctestplus -y
+```
+Install python3-pytest-openfiles
+```bash
+sudo apt-get install python3-pytest-openfiles -y
+```
+Install python3-pytest-arraydiff
+```bash
+sudo apt-get install python3-pytest-arraydiff -y
+```
+Install python3-pytest-astropy
+```bash
+sudo apt-get install python3-pytest-astropy -y
+```
+Install python3-pytest-doctestplus
+```bash
+sudo apt-get install python3-pytest-doctestplus -y
+```
+Install python3-pytest-openfiles
+```bash
+sudo apt-get install python3-pytest-openfiles -y
+```
+Install python3-pytest-arraydiff
+```bash
+sudo apt-get install python3-pytest-arraydiff -y
+```
+Install python3-pytest-astropy
+```bash
+sudo apt-get install python3-pytest-astropy -y
+```
+Install python3-pytest-astropy-header
+```bash
+sudo apt-get install python3-pytest-astropy-header -y
 ```
 
 </details>
