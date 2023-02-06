@@ -21,7 +21,7 @@ docker stop $(docker ps -aq)
 - `docker exec -it "CONTAINER" bin/bash` เข้า shell ใน container
 - `docker inspect "CONTAINER"` สำหรับแสดงรายละเอียดของ container
 - `docker rename "CONTAINER" "NEW_NAME"` เปลี่ยนชื่อ container
-- `docker kill "CONTAINER"` สั่งให้ container หยุดทำงาน
+- `docker kill "CONTAINER"` สั่งให้ container หยุดทำงาน กรณี stop ไม่ได้
 - `docker stats` แสดง task container
 - `docker top` แสดง process ที่กำลังทำงานใน container
 - `docker pause "CONTAINER"` หยุดการทำงานของ container
