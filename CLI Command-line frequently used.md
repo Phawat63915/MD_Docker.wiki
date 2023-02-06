@@ -196,7 +196,7 @@ sudo apt-get install python3-pytest-astropy-header -y
 
 
 ## Container
-- `docker ps -a` แสดงรายการ container ทั้งหมด
+- `docker ps -a` แสดงรายการ container ทั้งหมด หรือ เช็ก port
 - `docker start "CONTAINER"` เริ่ม container ที่หยุดทำงานแล้ว
 - `docker stop "CONTAINER"` หยุด container ที่กำลังทำงานอยู่
 - `docker rm "CONTAINER"` ลบ container
