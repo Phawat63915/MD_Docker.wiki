@@ -18,7 +18,9 @@ docker stop $(docker ps -aq)
 docker exec -it "CONTAINER" bash
 ```
 <details><summary>To Do Example for Container Shell</summary>
+
 > **Note:** เลือกตัวอย่างที่ต้องการใช้งาน หรือ Pakcage ที่ต้องการติดตั้ง
+
 Install Vim and Nano for Edit File
 ```bash
 apt-get update -y && apt-get install vim nano -y
