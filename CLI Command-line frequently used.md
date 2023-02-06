@@ -12,6 +12,19 @@ docker start $(docker ps -aq)
 ```bash
 docker stop $(docker ps -aq)
 ```
+**Connect to container Shell**
+```bash
+docker exec -it "CONTAINER" bash
+```
+<details><summary>Command in Shell Example</summary>
+
+Install vim and nano
+```bash
+sudo apt-get update -y && sudo apt-get install vim nano -y
+```
+
+</details>
+
 
 ## Container
 - `docker ps -a` แสดงรายการ container ทั้งหมด
