@@ -22,9 +22,9 @@ Install vim and nano
 ```bash
 sudo apt-get update -y && sudo apt-get install vim nano -y
 ```
-Install git
+Install git for Clone Project Github
 ```bash
-sudo apt-get install git -y
+sudo apt-get update -y && sudo apt-get install git -y
 ```
 Install curl and wget
 ```bash
@@ -35,6 +35,7 @@ Install zip
 sudo apt-get update -y && sudo apt-get install zip unzip -y
 ```
 
+<!-- 
 Install python3
 ```bash
 sudo apt-get install python3 -y
@@ -186,7 +187,7 @@ sudo apt-get install python3-pytest-astropy -y
 Install python3-pytest-astropy-header
 ```bash
 sudo apt-get install python3-pytest-astropy-header -y
-```
+``` -->
 
 </details>
 
