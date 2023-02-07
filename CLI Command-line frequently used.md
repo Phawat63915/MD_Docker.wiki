@@ -237,7 +237,7 @@ docker compose up --build
 ```
 **Down delete all container from compose file directory**
 ```bash
-docker compose down --rmi all -v --remove-orphans --force
+docker compose down --rmi all -v --remove-orphans
 ```
 
 - `docker compose config` ตรวจสอบ syntax ของ compose file
