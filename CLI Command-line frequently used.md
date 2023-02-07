@@ -233,11 +233,11 @@ sudo apt-get install python3-pytest-astropy-header -y
 
 **Up and build | add** `-d` **for run in background**
 ```bash
-docker compose up --build --no-cache
+docker compose up --build
 ```
 **Down delete all container from compose file directory**
 ```bash
-docker compose down --rmi all -v --remove-orphans
+docker compose down --rmi all -v --remove-orphans --force
 ```
 
 - `docker compose config` ตรวจสอบ syntax ของ compose file
