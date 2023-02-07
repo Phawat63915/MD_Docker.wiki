@@ -21,19 +21,19 @@ docker exec -it "CONTAINER" bash
 
 > **Note:** เลือกตัวอย่างที่ต้องการใช้งาน หรือ Pakcage ที่ต้องการติดตั้ง
 
-Install Vim and Nano for Edit File
+Install Vim and Nano for Edit File (สำหรับแก้ไขไฟล์ด้วย `vi`, `vim`, `nano`)
 ```bash
 apt-get update -y && apt-get install vim nano -y
 ```
-Install git for Clone Project Github
+Install git for Clone Project Github (สำหรับ Clone Project จาก Github `git clone <repo_url>`)
 ```bash
 apt-get update -y && apt-get install git -y
 ```
-Install curl and wget for Download File
+Install curl and wget for Download File (สำหรับ Download ไฟล์ด้วย `curl`, `wget`)
 ```bash
 apt-get update -y && apt-get install curl wget -y
 ```
-Install zip and unzip for Compress and Decompress File
+Install zip and unzip for Compress and Decompress File (สำหรับ Compress และ Decompress ไฟล์ด้วย `zip`, `unzip`)
 ```bash
 apt-get update -y && apt-get install zip unzip -y
 ```
